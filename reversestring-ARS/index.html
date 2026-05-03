@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reverse String</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f5f5f7;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #1d1d1f;
+        }
+
+        .card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 48px 40px;
+            width: 100%;
+            max-width: 520px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            color: #6e6e73;
+            margin-bottom: 32px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #6e6e73;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"] {
+            width: 100%;
+            padding: 14px 16px;
+            font-size: 16px;
+            border: 1.5px solid #d2d2d7;
+            border-radius: 10px;
+            outline: none;
+            transition: border-color 0.2s;
+            background: #fafafa;
+            color: #1d1d1f;
+        }
+
+        input[type="text"]:focus {
+            border-color: #0071e3;
+            background: #fff;
+        }
+
+        input[type="text"].error-input {
+            border-color: #ff3b30;
+            background: #fff5f5;
+        }
+
+        button {
+            margin-top: 16px;
+            width: 100%;
+            padding: 14px;
+            font-size: 16px;
+            font-weight: 600;
+            background-color: #0071e3;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.1s;
+            letter-spacing: 0.1px;
+        }
+
+        button:hover {
+            background-color: #0077ed;
+        }
+
+        button:active {
+            transform: scale(0.98);
+            background-color: #005bb5;
+        }
+
+        .result-box {
+            margin-top: 28px;
+            padding: 20px;
+            border-radius: 12px;
+            font-size: 18px;
+            font-weight: 500;
+            text-align: center;
+            display: none;
+            word-break: break-all;
+        }
+
+        .result-box.success {
+            background-color: #f0f9ff;
+            border: 1.5px solid #b3d9f7;
+            color: #0071e3;
+            display: block;
+        }
+
+        .result-box.error {
+            background-color: #fff5f5;
+            border: 1.5px solid #ffbbb8;
+            color: #ff3b30;
+            display: block;
+            font-size: 15px;
+        }
+
+        .result-label {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 6px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Reverse String</h1>
+        <p class="subtitle">Type any text and flip it instantly.</p>
+
+        <label for="inputString">Your Text</label>
+        <input type="text" id="inputString" placeholder="e.g. Hello World" autocomplete="off" />
+
+        <button onclick="reverseString()">Reverse ↩</button>
+
+        <div id="resultBox" class="result-box">
+            <div class="result-label" id="resultLabel"></div>
+            <div id="resultText"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
